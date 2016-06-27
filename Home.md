@@ -1,6 +1,6 @@
 # Movie-search
 
-This project will list the movie based on year and show their details on click. Listing is done using http://api.themoviedb.org website. Details is being given by the combination of both http://api.themoviedb.org and http://www.omdbapi.com. This Movie-Searh is implemented using nodejs, express, and angularjs.
+This project will list the movie based on year and show their details on click. On clicking movie poster on detail page will show you the trailer of the movie.Listing is done using http://api.themoviedb.org website. Details is being given by the combination of both http://api.themoviedb.org and http://www.omdbapi.com. This Movie-Searh is implemented using nodejs, express, and angularjs.
 
 Each page show list of 20 movies and more movies can be viewed by toggling over the buttons(next and previous). If movie is searched without year , alert will be generated.
 
